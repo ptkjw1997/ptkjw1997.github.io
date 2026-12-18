@@ -1,4 +1,7 @@
-
           <div class="publications">
             {% bibliography -f {{ site.scholar.bibliography }} -q @*[selected=true]* %}
+          </div>
+          <h3 class="selected-subheader">Related MLLM Papers</h3>
+          <div class="publications">
+            {% bibliography -f {{ site.scholar.bibliography }} -q @*[related=true]* %}
           </div>
